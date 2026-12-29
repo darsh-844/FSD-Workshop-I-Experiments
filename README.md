@@ -1,8 +1,8 @@
 # FSD Workshop-I Experiments (25VA351)
 
-- **Name:** Shivam Sharma
-- **Roll No.:** 2500320310112
-- **Branch:** ECE A (B.Tech 2nd Year)
+- **Name:** Darsh Jaiswal
+- **Roll No.:** 2500320310042
+- **Branch:** ECE-A 
 
 ## Index
 | No. | Experiment | Folder |
